@@ -1,7 +1,6 @@
 ## 👋 Heyho!
 I'm Rin! I'm an aspinging <b>multiplatform App Developer</b>, writer in my free times and some day (I hope) game dev!<br>
 I'm currently doing a superior vocational school course on Multiplatform App Development!<br><br>
-Kudos to @spaceseaotter (Ushio Tanaka) for their Ado art I'm using as a profile pic! If you like their art please follow them on Instagram!
 <br/>
 <br/>
 ## ⚙️ Technical Skills
